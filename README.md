@@ -1,5 +1,6 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Duet-Sports
 =======
 # apps
@@ -22,3 +23,6 @@ samples, guidance on mobile development, and a full API reference.
 =======
 # Duet-Sports
 >>>>>>> origin/main
+=======
+# Duet-Sports
+>>>>>>> 1637bdd4a6cb8c6edeae5496df782d706c6e1391

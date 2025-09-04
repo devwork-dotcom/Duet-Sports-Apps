@@ -3,127 +3,23 @@
 *.log
 *.pyc
 *.swp
-.DS_Store
-.atom/
 .buildlog/
-.svn/
-Thumbs.db
 
-# IntelliJ/Android Studio
-*.iml
-*.ipr
-*.iws
-.idea/
-.idea/workspace.xml
-.idea/tasks.xml
-.idea/dictionaries
-.idea/modules.xml
-.idea/.name
-.idea/copyright/
-.idea/scopes/
-.idea/codeStyles/
-.idea/shelf/
 
-# Visual Studio Code
-.vscode/
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
 
-# Flutter/Dart/Pub
 .dart_tool/
 .flutter-plugins
 .flutter-plugins-dependencies
-.pub-cache/
-.pub/
 .packages
-.build/
-**/doc/api/
 
-# Android
-android/.gradle/
-android/app/build/
-android/app/debug/
-android/app/profile/
-android/app/release/
-android/local.properties
-android/generated/
-android/captures/
-android/key.properties
 
-# iOS
-ios/.generated/
-ios/Flutter/.last_build_id
-ios/Flutter/App.framework/
-ios/Flutter/Flutter.framework/
-ios/Flutter/Flutter.podspec
-ios/Flutter/Generated.xcconfig
-ios/Pods/
-ios/Runner.xcworkspace/xcuserdata/
-ios/Runner.xcarchive/
-ios/ServiceDefinitions.json
-ios/Runner/GeneratedPluginRegistrant.*
 
 # macOS
-macos/Flutter/
-macos/.generated/
-macos/Flutter/GeneratedPluginRegistrant.swift
-macos/Runner.xcworkspace/xcuserdata/
-macos/Runner.xcarchive/
 
 # Windows
-windows/flutter/
-windows/.generated/
-windows/runner/Debug/
-windows/runner/Release/
-
-# APK/AAB files - NEWLY ADDED
-*.apk
-*.aab
-*.app
-/app-debug.apk
-/app-release.apk
-/build/app/outputs/
-/build/app/intermediates/
-
-# Build outputs (সব platforms) - NEWLY ADDED
-/build/
-/android/build/
-/ios/build/
-/macos/build/
-/windows/build/
-/linux/build/
-/web/build/
 
 # Linux
-linux/flutter/
-linux/.generated/
-linux/flutter/generated_plugin_registrant.*
-
-# Web
-web/.dart_tool/
-
-# Symbolication
-app.*.symbols
-app.*.map.json
-
-# Environment variables
-.env
-.env.production
-.env.development
-.env.local
-
-# Firebase (if used)
-**/google-services.json
-**/GoogleService-Info.plist
 
 # Coverage
 coverage/
 
-# Temporary files
-*.tmp
-*.temp
-
-# Server URL (sensitive file)
-lib/ServerUrl.dart
